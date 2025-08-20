@@ -12,7 +12,7 @@ import FinishingUp from "./FinishingUp";
 import ThankYou from "./ThankYou";
 
 function MultiStepForm() {
-    const [formStatus, setFormStatus] = useState(4);
+    const [formStatus, setFormStatus] = useState(1);
     const formData = useFormData(state => state.formData);
     const setErrors = useFormData(state => state.setErrors);
 
